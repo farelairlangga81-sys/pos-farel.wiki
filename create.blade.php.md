@@ -1,0 +1,11 @@
+h1>Add Category</h3>
+<form action="{{ route('category.store') }}" method="POST">
+    {{ csrf_field() }}
+    <label>Nama:</label>
+    <input type="text" name="name">
+    <br>
+    <label>Deksripsi:</label>
+    <textarea name="description"></textarea>
+    <br>
+    <button type="submit">Save</button>
+</form>
